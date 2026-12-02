@@ -1,0 +1,6 @@
+garminconnect>=0.3.20
+curl_cffi
+streamlit>=1.49  # older versions lack width="stretch" on buttons and charts
+plotly>=5.24
+pandas>=2.2
+numpy

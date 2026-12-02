@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Streamlit: keep config.toml (theme), never commit secrets
+.streamlit/secrets.toml
+
+# Personal Garmin data and login tokens (if GARMIN_FI_CACHE points inside the repo)
+*.sqlite
+*.sqlite3
+*.db
+session.json
+.garmin-fitness-index/
+
+# Data exports from the dashboard ("All data as ZIP")
+garmin_fitness_index.zip
+*.csv
+
+# Local tooling and OS files
+.env
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

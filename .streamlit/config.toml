@@ -1,0 +1,13 @@
+# Dark theme to match the custom CSS in style.py (referenced in README.md).
+[theme]
+base = "dark"
+primaryColor = "#2997ff"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#1c1c1e"
+textColor = "#f5f5f7"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
